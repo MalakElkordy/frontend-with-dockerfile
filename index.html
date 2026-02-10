@@ -91,16 +91,10 @@
   <body>
     <div class="container">
       <h1>Welcome Home</h1>
-      <p id="username">Loading...</p>
+      <p>Malak Kordy</p>
       <a href="#" class="cta-button">Login</a>
     </div>
 
-    <script>
-      fetch("/username")
-        .then((res) => res.text())
-        .then((name) => {
-          document.getElementById("username").innerText = name;
-        });
-    </script>
+
   </body>
 </html>
