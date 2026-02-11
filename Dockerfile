@@ -1,5 +1,5 @@
 # Use nginx alpine for a lightweight image
-FROM nginx:alpine
+FROM docker.io/library/nginx:alpine
 
 # Copy the HTML file to nginx's default public directory
 COPY index.html /usr/share/nginx/html/
